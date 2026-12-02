@@ -1,0 +1,6 @@
+{
+  "name": "Veloura",
+  "description": "A luxury modern lifestyle and fashion e-commerce Android app featuring curated collections, smart search and filters, wishlist, shopping bag, and cloud-synced orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,214 @@
+{
+  "entities": {
+    "WishlistItem": {
+      "title": "WishlistItem",
+      "description": "A product saved to a user's personal wishlist.",
+      "type": "object",
+      "properties": {
+        "productId": {
+          "type": "string",
+          "description": "Catalog product identifier matching the document ID."
+        },
+        "title": {
+          "type": "string",
+          "description": "Product display title."
+        },
+        "subtitle": {
+          "type": "string",
+          "description": "Short material or collection subtitle."
+        },
+        "category": {
+          "type": "string",
+          "description": "Product category name."
+        },
+        "imageKey": {
+          "type": "string",
+          "description": "Local bundled drawable resource key."
+        },
+        "priceCents": {
+          "type": "integer",
+          "description": "Unit price in US cents."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["productId", "title", "subtitle", "category", "imageKey", "priceCents", "createdAt"]
+    },
+    "CartItem": {
+      "title": "CartItem",
+      "description": "An item placed in a user's shopping bag with selected variant and quantity.",
+      "type": "object",
+      "properties": {
+        "productId": {
+          "type": "string",
+          "description": "Catalog product identifier."
+        },
+        "title": {
+          "type": "string",
+          "description": "Product display title."
+        },
+        "subtitle": {
+          "type": "string",
+          "description": "Short material or collection subtitle."
+        },
+        "imageKey": {
+          "type": "string",
+          "description": "Local bundled drawable resource key."
+        },
+        "unitPriceCents": {
+          "type": "integer",
+          "description": "Unit price in US cents."
+        },
+        "quantity": {
+          "type": "integer",
+          "description": "Item quantity between 1 and 20."
+        },
+        "selectedSize": {
+          "type": "string",
+          "description": "Selected size label."
+        },
+        "selectedColor": {
+          "type": "string",
+          "description": "Selected shade or finish label."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["productId", "title", "subtitle", "imageKey", "unitPriceCents", "quantity", "selectedSize", "selectedColor", "createdAt", "updatedAt"]
+    },
+    "ShippingAddress": {
+      "title": "ShippingAddress",
+      "description": "A user's saved delivery address.",
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string",
+          "description": "Address label such as Home or Studio."
+        },
+        "fullName": {
+          "type": "string",
+          "description": "Recipient full name."
+        },
+        "street": {
+          "type": "string",
+          "description": "Street address line."
+        },
+        "city": {
+          "type": "string",
+          "description": "City and state or region."
+        },
+        "postalCode": {
+          "type": "string",
+          "description": "Postal or ZIP code."
+        },
+        "phone": {
+          "type": "string",
+          "description": "Recipient contact phone number."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["label", "fullName", "street", "city", "postalCode", "phone", "createdAt", "updatedAt"]
+    },
+    "OrderRecord": {
+      "title": "OrderRecord",
+      "description": "A placed e-commerce order belonging to a user.",
+      "type": "object",
+      "properties": {
+        "orderNumber": {
+          "type": "string",
+          "description": "Human-readable order code."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["confirmed", "preparing", "shipped", "delivered"],
+          "description": "Current fulfillment status."
+        },
+        "itemsSummary": {
+          "type": "string",
+          "description": "Formatted summary of purchased items."
+        },
+        "itemCount": {
+          "type": "integer",
+          "description": "Total number of units in the order."
+        },
+        "subtotalCents": {
+          "type": "integer",
+          "description": "Subtotal in US cents."
+        },
+        "discountCents": {
+          "type": "integer",
+          "description": "Discount applied in US cents."
+        },
+        "shippingCents": {
+          "type": "integer",
+          "description": "Shipping fee in US cents."
+        },
+        "totalCents": {
+          "type": "integer",
+          "description": "Final order total in US cents."
+        },
+        "shippingAddress": {
+          "type": "string",
+          "description": "Formatted shipping destination."
+        },
+        "paymentLabel": {
+          "type": "string",
+          "description": "Selected payment method display label."
+        },
+        "promoCode": {
+          "type": "string",
+          "description": "Optional promotional code applied at checkout."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["orderNumber", "status", "itemsSummary", "itemCount", "subtotalCents", "discountCents", "shippingCents", "totalCents", "shippingAddress", "paymentLabel", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/wishlist/{productId}": {
+      "schema": { "$ref": "#/entities/WishlistItem" },
+      "description": "User-scoped saved wishlist items."
+    },
+    "/users/{userId}/cart/{cartItemId}": {
+      "schema": { "$ref": "#/entities/CartItem" },
+      "description": "User-scoped shopping bag items."
+    },
+    "/users/{userId}/addresses/{addressId}": {
+      "schema": { "$ref": "#/entities/ShippingAddress" },
+      "description": "User-scoped saved shipping addresses."
+    },
+    "/users/{userId}/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/OrderRecord" },
+      "description": "User-scoped order history records."
+    }
+  }
+}

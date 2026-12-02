@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Veloura</string>
+
+    <!-- Brand & Auth -->
+    <string name="brand_wordmark">VELOURA</string>
+    <string name="brand_subtitle">CURATED ATELIER &amp; OBJECTS</string>
+    <string name="auth_headline">Timeless pieces,\ncrafted to endure.</string>
+    <string name="auth_description">Sign in with Google to sync your shopping bag, saved wishlist, and order history across devices.</string>
+    <string name="auth_continue_google">Continue with Google</string>
+    <string name="auth_signing_in">Signing in…</string>
+    <string name="auth_security_note">Encrypted cloud sync powered by Google Sign-In</string>
+    <string name="guest_sync_title">Sync Your Atelier Across Devices</string>
+    <string name="guest_sync_subtitle">You are browsing as a guest. Sign in with Google anytime to back up your bag, saved pieces, and orders to the cloud.</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_discover">Discover</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_wishlist">Saved</string>
+    <string name="nav_bag">Bag</string>
+    <string name="nav_profile">Atelier</string>
+
+    <!-- Discover Screen -->
+    <string name="hero_season_label">AUTUMN / WINTER COLLECTION</string>
+    <string name="hero_title">Quiet Luxury\nEssentials</string>
+    <string name="hero_cta">Explore Collection</string>
+    <string name="flash_event_title">Atelier Private Event · 15% Off</string>
+    <string name="flash_event_cta">Apply ATELIER15</string>
+    <string name="section_featured">Editor\'s Picks</string>
+    <string name="section_recently_viewed">Recently Viewed</string>
+    <string name="section_curated">Curated Pieces</string>
+    <string name="view_all">View all</string>
+    <string name="quick_add">Add</string>
+    <string name="quick_view">Quick View</string>
+    <string name="added_to_bag">Added to bag</string>
+
+    <!-- Explore / Search -->
+    <string name="search_placeholder">Search coats, leather, watches…</string>
+    <string name="search_empty_title">No matching pieces</string>
+    <string name="search_empty_subtitle">Try searching for cashmere, leather, watch, or clear active price filters.</string>
+    <string name="clear_filters">Reset filters</string>
+
+    <!-- Product Detail -->
+    <string name="select_size">Select Size</string>
+    <string name="size_guide">Size &amp; Fit Guide</string>
+    <string name="select_shade">Select Finish</string>
+    <string name="material_craft">Material &amp; Craftsmanship</string>
+    <string name="customer_reviews">Client Reviews</string>
+    <string name="write_review">Write a Review</string>
+    <string name="add_to_bag">Add to Bag</string>
+    <string name="in_stock_label">In Atelier Stock · Ships within 24h</string>
+
+    <!-- Wishlist -->
+    <string name="wishlist_title">Saved Pieces</string>
+    <string name="wishlist_empty_title">Your saved list is empty</string>
+    <string name="wishlist_empty_subtitle">Tap the heart on any piece to save it for later.</string>
+    <string name="move_to_bag">Move to Bag</string>
+
+    <!-- Bag & Checkout -->
+    <string name="bag_title">Shopping Bag</string>
+    <string name="bag_empty_title">Your shopping bag is empty</string>
+    <string name="bag_empty_subtitle">Explore our curated outerwear, Italian leather goods, and fine timepieces.</string>
+    <string name="browse_collection">Discover Pieces</string>
+    <string name="promo_hint">Promo code (e.g. ATELIER15)</string>
+    <string name="promo_apply">Apply</string>
+    <string name="proceed_checkout">Proceed to Checkout</string>
+    <string name="checkout_title">Express Checkout</string>
+    <string name="place_order">Place Order</string>
+    <string name="order_confirmed_title">Order Confirmed</string>
+    <string name="order_confirmed_subtitle">Thank you for shopping with Veloura. Your pieces are being prepared with care.</string>
+    <string name="continue_shopping">Continue Shopping</string>
+
+    <!-- Profile & Orders -->
+    <string name="profile_title">My Atelier</string>
+    <string name="currency_section">Display Currency</string>
+    <string name="orders_section">Order History</string>
+    <string name="addresses_section">Saved Addresses</string>
+    <string name="add_address">Add Address</string>
+    <string name="sign_out">Sign Out</string>
+</resources>
